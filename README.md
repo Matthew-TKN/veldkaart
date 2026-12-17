@@ -35,9 +35,11 @@ voeg ze samen via Delen of CSV.
 
 ## Alle gegevens exporteren
 
-`tools/export.mjs` haalt alle punten en gebieden uit de gedeelde opslag en zet ze in `export/`:
-een Excel-bestand (tabbladen Punten, Gebieden en Overzicht), CSV's, een GeoJSON voor QGIS of
-Google Earth en de ruwe data. Nodig: Node.js 18 of nieuwer.
+`tools/export.mjs` haalt alle punten en gebieden uit de gedeelde opslag, koppelt elk punt aan de
+dichtstbijzijnde straat en het perceel van MI-GLIS, en zet alles in `export/`: een Excel-bestand,
+CSV's (punten, per straat, gebieden, straten, percelen), GeoJSON voor QGIS of Google Earth, de ruwe
+data en een `LEESMIJ.md` die alles uitlegt, samen in één zip (handig om aan ChatGPT te geven).
+Nodig: Node.js 18 of nieuwer.
 
 ```
 cd tools
